@@ -509,6 +509,7 @@ ps.res.netease.com
 +.wmsjsteam.com
 +.dl.steam.clngaa.com
 +.dl.steam.ksyna.com
++.gstore.val.manlaxy.com
 +.st.dl.bscstorage.net
 +.st.dl.eccdnx.com
 +.st.dl.pinyuncloud.com
@@ -517,6 +518,7 @@ ps.res.netease.com
 +.steampowered.com.8686c.com
 +.steamstatic.com.8686c.com
 +.foxmail.com
++.gcloudsvcs.com
 +.gtimg.com
 +.idqqimg.com
 +.igamecj.com
@@ -818,6 +820,12 @@ ps.res.netease.com
 +.zhuihd.com
 +.cmbchina.com
 +.95516.com
++.cn.download.nvidia.com
++.made-in-china.com
++.micstatic.com
++.focuschina.com
++.vemic.com
++.trademessenger.com
 #放行 Github
 github.com
 *.github.com
