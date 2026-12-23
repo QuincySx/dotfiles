@@ -5,6 +5,10 @@ DOMAIN-SUFFIX,3ppp.top
 DOMAIN-SUFFIX,icloud-content.com
 DOMAIN-SUFFIX,mzstatic.com
 
+# 飞连 Feilian
+DOMAIN-SUFFIX,isealsuite.com
+DOMAIN-SUFFIX,corplink.volcengine.cn
+
 # Domestic GitHub Acceleration Proxies
 DOMAIN-SUFFIX,gh-proxy.org
 DOMAIN-SUFFIX,ghfast.top
